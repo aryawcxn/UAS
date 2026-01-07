@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz Pengolahan Citra Digital</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header">
+            <h1>Quiz Pengolahan Citra Digital</h1>
+            <p>Waktu pengerjaan: <strong>1 Jam 30 Menit</strong></p>
+            <div id="timer">90:00</div>
+        </header>
+        
+        <main class="container">
+            <div id="quiz-box">
+                <h2 id="question"></h2>
+                <div id="answers"></div>
+                <button id="nextBtn" onclick="nextQuestion()">Next</button>
+            </div>
+            
+            <div id="result" class="hidden result-box">
+                <h2>Hasil Quiz</h2>
+                <p id="scoreText"></p>
+                <p id="percentageText"></p>
+                <a href="index.html">Kembali ke Home</a>
+            </div>
+        </main>
+        
+        <script src="quiz.js"></script>
+    </body>
+</html>
